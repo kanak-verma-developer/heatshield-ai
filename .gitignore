@@ -13,7 +13,6 @@ data/training_data.csv
 config.bat
 node_modules
 
-.env
 
 # Python virtual environments
 .venv/
