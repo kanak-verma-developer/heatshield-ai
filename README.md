@@ -230,3 +230,12 @@ The long-term goal is to improve spatial accuracy through validated datasets, sa
 B.Tech — Computer Science & Engineering (Data Science)
 
 Interests: Web Development, Machine Learning, Environmental Data, and Practical Technology Solutions.
+
+### Run Locally (Windows)
+
+**Prerequisites:** Python 3.10+, Git and PowerShell.
+
+**1. Clone the repository**
+```powershell
+git clone https://github.com/kanak-verma-developer/heatshield-ai.git
+cd heatshield-ai
