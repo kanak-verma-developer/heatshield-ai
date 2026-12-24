@@ -4,7 +4,7 @@
   
   const API = location.protocol === 'file:'
     ? 'http://localhost:8000'
-    : 'https://heatshield-ai-75xc.onrender.com';
+    : ['localhost', '127.0.0.1'].includes(location.hostname) ? '' : 'https://heatshield-ai-75xc.onrender.com';
 
   const CITIES = ['Moradabad', 'Delhi'];
   const COLORS = {safe:'#22c55e', caution:'#eab308', extreme_caution:'#f97316', danger:'#ef4444', extreme_danger:'#b91c1c'};

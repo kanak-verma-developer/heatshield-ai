@@ -12,3 +12,11 @@ data/training_data.csv
 # whenever you change the data or the scikit-learn version.
 config.bat
 node_modules
+
+.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
